@@ -11,7 +11,7 @@ WORKDIR /app
 COPY package.json package-lock.json* ./
 RUN npm ci --only=production
 
-# Rebuild the source code only when needed
+# Rebuild the source code only when needed fgt
 FROM base AS builder
 WORKDIR /app
 COPY --from=deps /apps/node_modules ./node_modules
@@ -54,7 +54,7 @@ USER nextjs
 
 EXPOSE 8000
 
-ENV PORT 3000
+ENV PORT 8000
 # set hostname to localhost 
 ENV HOSTNAME "0.0.0.0
 
