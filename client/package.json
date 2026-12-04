@@ -4,7 +4,15 @@
   "description": "Weather App",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "next build",
+    "build:prod": "NODE_ENV=production next build",
+    "build:strict": "tsc --noEmit && next build",
+    "postbuild": "node scripts/copy-static.js && node scripts/copy-public.js",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:strict": "next lint --max-warnings 0",
+    "type-check": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json,css,md}\" \"*.{ts,tsx,js,jsx,json,md}\""
   },
   "author": "Rajdip Banerjee",
   "license": "ISC",

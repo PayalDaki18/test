@@ -36,7 +36,7 @@ const nextConfig: NextConfig = {
           },
         ],
       },
-      // Add specific headers for static assets
+
       {
         source: "/_next/static/(.*)",
         headers: [
@@ -58,7 +58,7 @@ const nextConfig: NextConfig = {
     CUSTOM_KEY: process.env.CUSTOM_KEY,
   },
 
-  // Image optimization
+  // Image optimization here do
   images: {
     domains: ["lh3.googleusercontent.com", "localhost", "images.pexels.com"],
     formats: ["image/webp", "image/avif"],
